@@ -40,6 +40,7 @@
 云端服务 | 科技上网 | 网络技术 | 数字创新
 
 🌐 官方网站：https://keleyun.org
+🚀 可乐云机场备用网址:https://keleyun2026.github.io/
 
 连接科技，畅享数字未来。
 
